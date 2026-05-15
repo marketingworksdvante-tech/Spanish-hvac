@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Cotizaciones HVAC Gratis en Rancho Cucamonga | Servicio El Mismo Día | (951) 505-4671</title>
+<meta name="description" content="Compare profesionales de HVAC de confianza cerca de Rancho Cucamonga, Chino Hills y Upland. Servicio el mismo día. Cotizaciones gratis. Llame al (951) 505-4671."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=DM+Sans:wght@400;500;600&family=Lora:ital@1&display=swap" rel="stylesheet"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+:root{--cream:#faf7f2;--warm:#f5efe6;--stone:#e8ddd0;--dark:#1a1410;--amber:#e8a020;--rust:#b85c2a;--white:#ffffff;--muted:#8a7a68;--border:rgba(107,79,58,0.15);--shadow:0 4px 24px rgba(26,20,16,0.08);}
+html{scroll-behavior:smooth;}
+body{background:var(--cream);color:var(--dark);font-family:'DM Sans',sans-serif;overflow-x:hidden;}
+
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(26,20,16,0.9);z-index:999;align-items:center;justify-content:center;padding:20px;}
+.modal-overlay.open{display:flex;}
+.modal-box{background:var(--white);width:100%;max-width:480px;position:relative;animation:popIn 0.3s ease;overflow:hidden;}
+.modal-close{position:absolute;top:14px;right:18px;background:none;border:none;color:rgba(255,255,255,0.6);font-size:24px;cursor:pointer;z-index:2;}
+.modal-head{background:var(--dark);padding:24px 32px;}
+.modal-title{font-family:'Playfair Display',serif;font-size:20px;font-weight:700;color:white;}
+.modal-title span{color:var(--amber);}
+.modal-sub{font-size:12px;color:rgba(255,255,255,0.5);margin-top:4px;}
+.modal-body{padding:28px 32px;}
+.modal-success{display:none;padding:40px 32px;text-align:center;}
+.msi{font-size:48px;margin-bottom:14px;}
+.mst{font-family:'Playfair Display',serif;font-size:22px;font-weight:800;color:var(--dark);margin-bottom:8px;}
+.mss{font-size:13px;color:var(--muted);line-height:1.65;}
+
+.fi{width:100%;background:var(--warm);border:1px solid var(--border);color:var(--dark);padding:13px 16px;font-family:'DM Sans',sans-serif;font-size:14px;outline:none;margin-bottom:10px;}
+.fi::placeholder{color:var(--muted);}
+.fi:focus{border-color:var(--rust);background:white;}
+.fsel{width:100%;background:var(--warm);border:1px solid var(--border);color:var(--muted);padding:13px 16px;font-family:'DM Sans',sans-serif;font-size:14px;outline:none;margin-bottom:10px;cursor:pointer;}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.sbtn{width:100%;background:var(--rust);color:white;border:none;padding:16px;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;cursor:pointer;transition:background 0.2s;margin-top:4px;}
+.sbtn:hover{background:#a04a1f;}
+.sbtn:disabled{opacity:0.5;cursor:not-allowed;}
+.fnote{font-size:11px;color:var(--muted);text-align:center;margin-top:10px;}
+
+.trust-top{background:var(--dark);padding:10px 24px;display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap;}
+.tt{font-size:11px;font-weight:600;color:rgba(255,255,255,0.65);letter-spacing:0.08em;text-transform:uppercase;display:flex;align-items:center;gap:6px;}
+.tt::before{content:'✓';color:var(--amber);}
+
+nav{background:var(--white);border-bottom:1px solid var(--border);padding:14px 40px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;position:sticky;top:0;z-index:100;box-shadow:var(--shadow);}
+.nlogo-name{font-family:'Playfair Display',serif;font-size:20px;font-weight:700;color:var(--dark);}
+.nlogo-tag{font-size:10px;font-weight:500;color:var(--muted);letter-spacing:0.15em;text-transform:uppercase;display:block;margin-top:1px;}
+.nlinks{display:flex;gap:24px;list-style:none;}
+.nlinks a{color:var(--rust);text-decoration:none;font-size:13px;font-weight:600;cursor:pointer;}
+.nright{display:flex;align-items:center;gap:12px;}
+.nphone{font-size:15px;font-weight:700;color:var(--rust);text-decoration:none;}
+.btn-nav{background:var(--rust);color:white;border:none;padding:11px 20px;font-family:'DM Sans',sans-serif;font-size:12px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;cursor:pointer;}
+.hamburger{display:none;background:none;border:none;cursor:pointer;flex-direction:column;gap:5px;}
+.hamburger span{display:block;width:22px;height:2px;background:var(--dark);}
+.mob-menu{display:none;position:fixed;inset:0;background:var(--white);z-index:99;flex-direction:column;align-items:center;justify-content:center;gap:28px;}
+.mob-menu.open{display:flex;}
+.mob-menu a{font-family:'Playfair Display',serif;font-size:32px;color:var(--dark);text-decoration:none;cursor:pointer;}
+
+.hero{background:var(--white);padding:80px 40px 0;}
+.hero-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start;}
+.hero-eyebrow{font-size:11px;font-weight:600;letter-spacing:0.25em;text-transform:uppercase;color:var(--rust);margin-bottom:20px;display:flex;align-items:center;gap:10px;}
+.hero-eyebrow::before{content:'';display:block;width:24px;height:1px;background:var(--rust);}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(38px,4.5vw,60px);font-weight:800;line-height:1.0;letter-spacing:-0.02em;color:var(--dark);margin-bottom:20px;}
+.hero h1 em{font-style:italic;color:var(--rust);}
+.hero-sub{font-family:'Lora',serif;font-style:italic;font-size:16px;color:var(--muted);line-height:1.75;margin-bottom:28px;}
+.hero-trust{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px;}
+.ht{font-size:12px;font-weight:600;color:var(--rust);display:flex;align-items:center;gap:6px;}
+.ht::before{content:'✓';color:var(--amber);font-weight:800;}
+.hero-cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px;}
+.btn-primary{background:var(--rust);color:white;border:none;padding:15px 28px;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;cursor:pointer;text-decoration:none;display:inline-block;}
+.btn-outline{background:transparent;color:var(--rust);border:1px solid var(--border);padding:15px 28px;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;cursor:pointer;text-decoration:none;display:inline-block;}
+.hero-areas{font-size:12px;color:var(--muted);}
+.hero-areas strong{color:var(--rust);}
+
+.hero-visual{background:linear-gradient(160deg,#0f0c09 0%,#1e1208 50%,#2a1a0e 100%);min-height:460px;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden;padding:48px 40px;}
+.hv-g1{position:absolute;top:-80px;right:-80px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(232,160,32,0.12) 0%,transparent 70%);pointer-events:none;}
+.hv-g2{position:absolute;bottom:-40px;left:-40px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(184,92,42,0.1) 0%,transparent 70%);pointer-events:none;}
+.hv-inner{position:relative;z-index:1;}
+.hv-eyebrow{font-size:10px;font-weight:600;letter-spacing:0.25em;text-transform:uppercase;color:rgba(232,160,32,0.8);margin-bottom:20px;display:flex;align-items:center;gap:8px;}
+.hv-eyebrow::before{content:'';display:block;width:20px;height:1px;background:rgba(232,160,32,0.5);}
+.hv-big{font-family:'Playfair Display',serif;font-size:64px;font-weight:800;color:white;line-height:1;margin-bottom:6px;}
+.hv-big span{color:var(--amber);}
+.hv-sub{font-family:'Lora',serif;font-style:italic;font-size:22px;color:rgba(255,255,255,0.5);margin-bottom:28px;}
+.hv-divider{width:48px;height:2px;background:linear-gradient(to right,rgba(232,160,32,0.8),transparent);margin-bottom:28px;}
+.hv-checks{display:flex;flex-direction:column;gap:14px;margin-bottom:28px;}
+.hv-check{display:flex;align-items:center;gap:12px;font-size:13px;color:rgba(255,255,255,0.65);}
+.hv-check::before{content:'✓';width:24px;height:24px;border:1px solid rgba(232,160,32,0.4);border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:10px;color:var(--amber);flex-shrink:0;}
+.hv-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.06);}
+.hvstat{background:#0f0c09;padding:16px 12px;text-align:center;}
+.hvstat-num{font-family:'Playfair Display',serif;font-size:22px;font-weight:800;color:var(--amber);display:block;}
+.hvstat-label{font-size:9px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-top:3px;}
+
+.tbar{background:var(--dark);padding:14px 24px;}
+.tbari{max-width:1000px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:center;gap:18px;}
+.tb{display:flex;align-items:center;gap:7px;font-size:11px;font-weight:600;color:rgba(255,255,255,0.6);letter-spacing:0.06em;text-transform:uppercase;}
+.tb::before{content:'✓';color:var(--amber);}
+
+.sec{padding:80px 40px;}
+.seci{max-width:1100px;margin:0 auto;}
+.slabel{font-size:10px;font-weight:600;letter-spacing:0.25em;text-transform:uppercase;color:var(--rust);margin-bottom:14px;display:flex;align-items:center;gap:10px;}
+.slabel::before{content:'';display:block;width:20px;height:1px;background:var(--rust);}
+.sh2{font-family:'Playfair Display',serif;font-size:clamp(28px,4vw,50px);font-weight:800;letter-spacing:-0.02em;line-height:1.05;}
+.sh2 em{font-style:italic;color:var(--rust);}
+
+.form-section{background:var(--cream);padding:0 40px 80px;}
+.form-section-inner{max-width:760px;margin:0 auto;}
+.form-card{background:var(--white);border:1px solid var(--border);box-shadow:0 8px 40px rgba(26,20,16,0.1);padding:0;}
+.form-header{background:var(--dark);padding:24px 32px;}
+.form-header-title{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:var(--white);}
+.form-header-title span{color:var(--amber);}
+.form-header-sub{font-size:12px;color:rgba(255,255,255,0.6);margin-top:4px;}
+.form-steps{padding:32px;}
+.step{display:none;}
+.step.active{display:block;animation:fadeUp 0.4s ease both;}
+.step-label{font-size:10px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--rust);margin-bottom:16px;display:flex;align-items:center;gap:8px;}
+.step-num{width:20px;height:20px;border-radius:50%;background:var(--rust);color:white;display:inline-flex;align-items:center;justify-content:center;font-size:10px;font-weight:800;}
+.step-title{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:var(--dark);margin-bottom:20px;}
+.service-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:24px;}
+.service-opt{background:var(--warm);border:2px solid var(--border);padding:16px 18px;cursor:pointer;transition:all 0.2s;display:flex;align-items:center;gap:12px;}
+.service-opt:hover,.service-opt.selected{border-color:var(--rust);background:white;}
+.service-opt-icon{font-size:22px;flex-shrink:0;}
+.service-opt-text{font-size:14px;font-weight:600;color:var(--dark);}
+.service-opt-sub{font-size:11px;color:var(--muted);margin-top:2px;}
+.progress-bar{height:4px;background:var(--stone);}
+.progress-fill{height:100%;background:var(--rust);transition:width 0.4s ease;}
+.back-btn{background:none;border:none;color:var(--muted);font-family:'DM Sans',sans-serif;font-size:13px;cursor:pointer;padding:0;margin-bottom:16px;display:flex;align-items:center;gap:6px;}
+.form-success{display:none;padding:48px 32px;text-align:center;}
+.fs-icon{font-size:56px;margin-bottom:16px;}
+.fs-title{font-family:'Playfair Display',serif;font-size:28px;font-weight:800;color:var(--dark);margin-bottom:8px;}
+.fs-sub{font-size:15px;color:var(--muted);line-height:1.65;margin-bottom:24px;}
+.fs-phone{font-size:22px;font-weight:800;color:var(--rust);text-decoration:none;display:block;}
+
+.areas-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:44px;}
+.area-card{background:var(--warm);padding:26px;border-bottom:2px solid transparent;transition:all 0.3s;cursor:pointer;}
+.area-card:hover{background:var(--white);border-bottom-color:var(--rust);}
+.area-city{font-family:'Playfair Display',serif;font-size:20px;font-weight:700;color:var(--dark);margin-bottom:4px;}
+.area-zip{font-size:10px;font-weight:600;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;}
+.area-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;}
+.atag{background:var(--stone);color:var(--rust);padding:3px 9px;font-size:11px;font-weight:600;}
+.area-desc{font-size:12px;color:var(--muted);line-height:1.65;margin-bottom:14px;}
+.area-desc strong{color:var(--rust);}
+.area-btn{font-size:11px;font-weight:600;color:var(--rust);letter-spacing:0.1em;text-transform:uppercase;cursor:pointer;background:none;border:none;font-family:'DM Sans',sans-serif;padding:0;}
+
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:44px;}
+.rev-card{background:var(--white);padding:30px;border-left:2px solid transparent;transition:border-color 0.3s;box-shadow:var(--shadow);}
+.rev-card:hover{border-left-color:var(--rust);}
+.rev-stars{color:var(--amber);font-size:13px;letter-spacing:2px;margin-bottom:12px;}
+.rev-text{font-family:'Lora',serif;font-style:italic;font-size:14px;line-height:1.8;color:var(--dark);margin-bottom:16px;}
+.rev-name{font-size:13px;font-weight:600;color:var(--dark);}
+.rev-area{font-size:11px;color:var(--muted);margin-top:2px;}
+
+.cta-band{background:var(--rust);padding:64px 40px;text-align:center;}
+.cta-title{font-family:'Playfair Display',serif;font-size:clamp(28px,4vw,48px);font-weight:800;color:white;margin-bottom:10px;}
+.cta-title em{font-style:italic;color:var(--amber);}
+.cta-sub{font-size:15px;color:rgba(255,255,255,0.7);margin-bottom:32px;}
+.cta-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
+.btn-white{background:white;color:var(--rust);border:none;padding:16px 32px;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;cursor:pointer;text-decoration:none;display:inline-block;}
+.btn-outline-white{background:transparent;color:white;border:2px solid rgba(255,255,255,0.4);padding:16px 32px;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;cursor:pointer;text-decoration:none;display:inline-block;}
+
+.info-bar{background:var(--dark);padding:52px 40px;}
+.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;max-width:900px;margin:0 auto;text-align:center;}
+.iicon{font-size:24px;margin-bottom:10px;}
+.ititle{font-family:'Playfair Display',serif;font-size:18px;color:var(--amber);margin-bottom:6px;}
+.ibody{font-size:13px;color:rgba(255,255,255,0.4);line-height:1.7;}
+.ibody strong{color:var(--white);}
+.ibody a{color:var(--amber);text-decoration:none;}
+
+footer{background:#0e0b08;border-top:1px solid rgba(255,255,255,0.05);padding:48px 40px 28px;}
+.footer-inner{max-width:1100px;margin:0 auto;}
+.footer-top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;margin-bottom:36px;}
+.fbrand{font-family:'Playfair Display',serif;font-size:20px;font-weight:700;color:white;}
+.ftagline{font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.25);margin:4px 0 10px;}
+.fdesc{font-size:13px;color:rgba(255,255,255,0.3);line-height:1.7;max-width:220px;}
+.fphone{font-size:16px;font-weight:600;color:var(--amber);text-decoration:none;display:block;margin-top:12px;}
+.fctitle{font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--amber);font-weight:600;margin-bottom:14px;}
+.flinks{list-style:none;}
+.flinks li{margin-bottom:8px;}
+.flinks a{font-size:13px;color:rgba(255,255,255,0.3);text-decoration:none;cursor:pointer;}
+.flinks a:hover{color:white;}
+.fbot{border-top:1px solid rgba(255,255,255,0.05);padding-top:18px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;}
+.fcopy{font-size:12px;color:rgba(255,255,255,0.2);}
+.faward{font-size:11px;color:var(--amber);}
+
+.smob{display:none;position:fixed;bottom:0;left:0;right:0;z-index:88;background:var(--rust);color:white;padding:18px;text-align:center;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;text-decoration:none;}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px);}to{opacity:1;transform:translateY(0);}}
+@keyframes popIn{from{opacity:0;transform:scale(0.94);}to{opacity:1;transform:scale(1);}}
+
+@media(max-width:900px){
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-visual{display:none;}
+  .areas-grid,.rev-grid{grid-template-columns:1fr;}
+  .footer-top{grid-template-columns:1fr 1fr;gap:28px;}
+  .info-grid{grid-template-columns:1fr;gap:20px;}
+  .smob{display:block;}
+  nav{padding:14px 20px;}
+  .nlinks{display:none;}
+  .hamburger{display:flex;}
+  .hero{padding:52px 20px 0;}
+  .sec,.form-section{padding-left:20px;padding-right:20px;}
+  .service-grid{grid-template-columns:1fr;}
+  .cta-btns{flex-direction:column;align-items:center;}
+  .frow{grid-template-columns:1fr;}
+}
+@media(max-width:580px){.footer-top{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-head">
+      <div class="modal-title">Obtenga <span>Cotizaciones Gratis</span></div>
+      <div class="modal-sub">Compare profesionales locales en 60 segundos · Sin compromiso</div>
+    </div>
+    <div class="modal-body" id="modal-body">
+      <div class="frow"><input class="fi" id="mn" placeholder="Su Nombre *"/><input class="fi" id="mp" placeholder="Número de Teléfono *" type="tel"/></div>
+      <div class="frow"><input class="fi" id="mz" placeholder="Código Postal"/><select class="fsel" id="ms"><option value="">Servicio Necesario</option><option>Reparación de AC</option><option>Nueva Unidad de AC</option><option>Calefacción / Horno</option><option>Reparación de Emergencia</option><option>Mantenimiento</option></select></div>
+      <button class="sbtn" id="msub" onclick="submitModal()">Obtener Mis Cotizaciones Gratis →</button>
+      <p class="fnote">🔒 Su información solo se comparte con profesionales locales de HVAC seleccionados.</p>
+    </div>
+    <div class="modal-success" id="modal-success">
+      <div class="msi">✅</div>
+      <div class="mst">¡Estamos Conectándole!</div>
+      <div class="mss">Estamos conectándole con los mejores profesionales de HVAC cerca de usted. Espere una llamada en 30 minutos.<br/><br/>¿Necesita ayuda inmediata?<br/><a href="tel:9515054671" style="color:var(--rust);font-weight:800;">(951) 505-4671</a></div>
+    </div>
+  </div>
+</div>
+
+<!-- TRUST TOP -->
+<div class="trust-top">
+  <span class="tt">Profesionales Locales de HVAC</span>
+  <span class="tt">Cotizaciones Gratis Sin Compromiso</span>
+  <span class="tt">Servicio el Mismo Día</span>
+  <span class="tt">Sirviendo Rancho Cucamonga y IE</span>
+</div>
+
+<!-- NAV -->
+<nav>
+  <div>
+    <span class="nlogo-name">IE Home Comfort</span>
+    <span class="nlogo-tag">Mercado de HVAC · Inland Empire</span>
+  </div>
+  <ul class="nlinks">
+    <li><a href="#areas">Áreas de Servicio</a></li>
+    <li><a href="#reviews">Opiniones</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+  <div class="nright">
+    <a href="tel:9515054671" class="nphone">(951) 505-4671</a>
+    <button class="btn-nav" onclick="openModal()">Cotización Gratis</button>
+  </div>
+  <button class="hamburger" onclick="document.getElementById('mobmenu').classList.add('open')"><span/><span/><span/></button>
+</nav>
+
+<div class="mob-menu" id="mobmenu">
+  <button onclick="document.getElementById('mobmenu').classList.remove('open')" style="position:absolute;top:24px;right:24px;background:none;border:none;font-size:28px;cursor:pointer;">✕</button>
+  <a href="#areas" onclick="document.getElementById('mobmenu').classList.remove('open')">Áreas de Servicio</a>
+  <a href="#reviews" onclick="document.getElementById('mobmenu').classList.remove('open')">Opiniones</a>
+  <a href="#contacto" onclick="document.getElementById('mobmenu').classList.remove('open')">Contacto</a>
+  <button class="btn-nav" onclick="openModal();document.getElementById('mobmenu').classList.remove('open')">Cotización Gratis</button>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-eyebrow">Rancho Cucamonga · Chino Hills · Upland · IE</div>
+      <h1>Compare Profesionales<br/>de HVAC <em>Cerca de Usted.</em></h1>
+      <p class="hero-sub">Obtenga cotizaciones el mismo día de técnicos locales de confianza. Sin compromiso, sin presión.</p>
+      <div class="hero-trust">
+        <span class="ht">Cotizaciones Gratis</span>
+        <span class="ht">Servicio el Mismo Día</span>
+        <span class="ht">Profesionales Locales</span>
+        <span class="ht">Sin Cargos Ocultos</span>
+      </div>
+      <div class="hero-cta-row">
+        <button class="btn-primary" onclick="openModal()">Obtener Mi Cotización Gratis →</button>
+        <a href="tel:9515054671" class="btn-outline">📞 (951) 505-4671</a>
+      </div>
+      <p class="hero-areas">Sirviendo <strong>Rancho Cucamonga</strong>, <strong>Chino Hills</strong>, <strong>Upland</strong>, <strong>Ontario</strong>, <strong>Fontana</strong> y todo el Inland Empire</p>
+    </div>
+    <div class="hero-visual">
+      <div class="hv-g1"></div><div class="hv-g2"></div>
+      <div class="hv-inner">
+        <div class="hv-eyebrow">IE Home Comfort</div>
+        <div class="hv-big">Gratis.<br/><span>Hoy.</span></div>
+        <div class="hv-sub">Servicio el mismo día.</div>
+        <div class="hv-divider"></div>
+        <div class="hv-checks">
+          <div class="hv-check">Compare múltiples profesionales locales</div>
+          <div class="hv-check">Servicio disponible el mismo día</div>
+          <div class="hv-check">Sin compromiso · Sin cargos ocultos</div>
+          <div class="hv-check">Sirviendo Rancho Cucamonga y el IE</div>
+        </div>
+        <div class="hv-stats">
+          <div class="hvstat"><span class="hvstat-num">Rápido</span><div class="hvstat-label">Cotización</div></div>
+          <div class="hvstat"><span class="hvstat-num">Gratis</span><div class="hvstat-label">Sin Compromiso</div></div>
+          <div class="hvstat"><span class="hvstat-num">24/7</span><div class="hvstat-label">Emergencias</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TRUST BAR -->
+<div class="tbar">
+  <div class="tbari">
+    <span class="tb">Verificación de Elegibilidad Gratis</span>
+    <span class="tb">Sin Compromiso</span>
+    <span class="tb">Profesionales Locales del IE</span>
+    <span class="tb">Servicio el Mismo Día</span>
+  </div>
+</div>
+
+<!-- STEP FORM -->
+<div class="form-section">
+  <div class="form-section-inner">
+    <div class="form-card">
+      <div class="progress-bar"><div class="progress-fill" id="progress" style="width:25%"></div></div>
+      <div class="form-header">
+        <div class="form-header-title">Obtenga Sus <span>Cotizaciones Gratis de HVAC</span></div>
+        <div class="form-header-sub">Toma 60 segundos · Sin compromiso · Compare profesionales locales</div>
+      </div>
+      <div class="form-steps" id="form-steps">
+        <div class="step active" id="step1">
+          <div class="step-label"><span class="step-num">1</span> Paso 1 de 4</div>
+          <div class="step-title">¿Qué servicio necesita?</div>
+          <div class="service-grid">
+            <div class="service-opt" onclick="selectService('Reparación de AC',this)"><span class="service-opt-icon">❄️</span><div><div class="service-opt-text">Reparación de AC</div><div class="service-opt-sub">Reparar unidad existente</div></div></div>
+            <div class="service-opt" onclick="selectService('Nueva Unidad de AC',this)"><span class="service-opt-icon">🆕</span><div><div class="service-opt-text">Nueva Unidad de AC</div><div class="service-opt-sub">Reemplazo completo</div></div></div>
+            <div class="service-opt" onclick="selectService('Calefacción / Horno',this)"><span class="service-opt-icon">🔥</span><div><div class="service-opt-text">Calefacción / Horno</div><div class="service-opt-sub">Reparar o reemplazar</div></div></div>
+            <div class="service-opt" onclick="selectService('Emergencia',this)"><span class="service-opt-icon">🚨</span><div><div class="service-opt-text">Emergencia</div><div class="service-opt-sub">Necesito ayuda ahora</div></div></div>
+            <div class="service-opt" onclick="selectService('Mantenimiento',this)"><span class="service-opt-icon">🔧</span><div><div class="service-opt-text">Mantenimiento</div><div class="service-opt-sub">Revisión / inspección</div></div></div>
+            <div class="service-opt" onclick="selectService('Otro',this)"><span class="service-opt-icon">💬</span><div><div class="service-opt-text">Otro</div><div class="service-opt-sub">Otro servicio</div></div></div>
+          </div>
+        </div>
+        <div class="step" id="step2">
+          <button class="back-btn" onclick="goBack(1)">← Atrás</button>
+          <div class="step-label"><span class="step-num">2</span> Paso 2 de 4</div>
+          <div class="step-title">¿Cuál es su código postal?</div>
+          <input class="fi" id="s2-zip" placeholder="ej. 91730" maxlength="5" style="font-size:24px;font-weight:700;letter-spacing:0.1em;"/>
+          <p style="font-size:13px;color:var(--muted);margin-bottom:16px;">Lo usamos para encontrar profesionales en su área.</p>
+          <button class="sbtn" onclick="goStep3()">Continuar →</button>
+        </div>
+        <div class="step" id="step3">
+          <button class="back-btn" onclick="goBack(2)">← Atrás</button>
+          <div class="step-label"><span class="step-num">3</span> Paso 3 de 4</div>
+          <div class="step-title">¿Cuál es su número de teléfono?</div>
+          <input class="fi" id="s3-phone" placeholder="(XXX) XXX-XXXX" type="tel" style="font-size:20px;font-weight:600;"/>
+          <p style="font-size:13px;color:var(--muted);margin-bottom:16px;">Los profesionales le llamarán con su mejor cotización.</p>
+          <button class="sbtn" onclick="goStep4()">Continuar →</button>
+        </div>
+        <div class="step" id="step4">
+          <button class="back-btn" onclick="goBack(3)">← Atrás</button>
+          <div class="step-label"><span class="step-num">4</span> Paso 4 de 4</div>
+          <div class="step-title">Último paso — su nombre</div>
+          <input class="fi" id="s4-name" placeholder="Su Nombre Completo *"/>
+          <input class="fi" id="s4-email" placeholder="Correo Electrónico (opcional)" type="email"/>
+          <button class="sbtn" id="final-btn" onclick="submitForm()">Obtener Mis Cotizaciones Gratis →</button>
+          <p class="fnote">🔒 Su información solo se comparte con profesionales locales de HVAC seleccionados.</p>
+        </div>
+      </div>
+      <div class="form-success" id="form-success">
+        <div class="fs-icon">🎉</div>
+        <div class="fs-title">¡Estamos Conectándole!</div>
+        <div class="fs-sub">Estamos conectándole con los mejores profesionales de HVAC cerca de usted. Espere una llamada en 30 minutos.</div>
+        <a href="tel:9515054671" class="fs-phone">(951) 505-4671</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICE AREAS -->
+<section class="sec" id="areas" style="background:var(--white);">
+  <div class="seci">
+    <div class="slabel">Dónde Servimos</div>
+    <h2 class="sh2">Profesionales de HVAC en Todo el <em>Inland Empire</em></h2>
+    <div class="areas-grid">
+      <div class="area-card" onclick="openModal()"><div class="area-city">Rancho Cucamonga</div><div class="area-zip">ZIP: 91730 · 91701 · 91739</div><div class="area-tags"><span class="atag">Reparación AC</span><span class="atag">Nuevas Unidades</span><span class="atag">Emergencia</span></div><p class="area-desc">Encuentre <strong>profesionales de HVAC en Rancho Cucamonga</strong>. Servicio el mismo día disponible.</p><button class="area-btn">Cotización en Rancho →</button></div>
+      <div class="area-card" onclick="openModal()"><div class="area-city">Chino Hills</div><div class="area-zip">ZIP: 91709</div><div class="area-tags"><span class="atag">Servicio Premium</span><span class="atag">Mantenimiento</span><span class="atag">Calefacción</span></div><p class="area-desc"><strong>Servicio de HVAC en Chino Hills</strong>. Cotizaciones gratis para hogares residenciales.</p><button class="area-btn">Cotización en Chino Hills →</button></div>
+      <div class="area-card" onclick="openModal()"><div class="area-city">Upland</div><div class="area-zip">ZIP: 91784 · 91786</div><div class="area-tags"><span class="atag">Instalación AC</span><span class="atag">Horno</span><span class="atag">Calidad de Aire</span></div><p class="area-desc">Compare <strong>cotizaciones de HVAC en Upland</strong>. Profesionales locales para hogares residenciales.</p><button class="area-btn">Cotización en Upland →</button></div>
+      <div class="area-card" onclick="openModal()"><div class="area-city">Ontario</div><div class="area-zip">ZIP: 91762 · 91761</div><div class="area-tags"><span class="atag">Emergencia</span><span class="atag">Comercial</span><span class="atag">Residencial</span></div><p class="area-desc"><strong>Servicio de HVAC en Ontario CA</strong> — respuesta rápida para fallas de AC y calefacción.</p><button class="area-btn">Cotización en Ontario →</button></div>
+      <div class="area-card" onclick="openModal()"><div class="area-city">Claremont</div><div class="area-zip">ZIP: 91711</div><div class="area-tags"><span class="atag">Premium</span><span class="atag">Eficiencia Energética</span></div><p class="area-desc">Encuentre <strong>profesionales de HVAC en Claremont</strong>. Sistemas eficientes para hogares de calidad.</p><button class="area-btn">Cotización en Claremont →</button></div>
+      <div class="area-card" onclick="openModal()"><div class="area-city">Fontana</div><div class="area-zip">ZIP: 92335 · 92336</div><div class="area-tags"><span class="atag">Emergencia 24/7</span><span class="atag">Reparación AC</span></div><p class="area-desc"><strong>HVAC de emergencia en Fontana</strong> — respuesta el mismo día para fallas de AC y calefacción.</p><button class="area-btn">Cotización en Fontana →</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="sec" id="reviews" style="background:var(--cream);">
+  <div class="seci">
+    <div class="slabel">Lo Que Dicen los Propietarios</div>
+    <h2 class="sh2">La Confianza de Propietarios en <em>todo el IE</em></h2>
+    <div class="rev-grid">
+      <div class="rev-card"><div class="rev-stars">★★★★★</div><p class="rev-text">"Encontré un excelente técnico de HVAC en menos de 10 minutos. Mismo día, precio justo. Soy cliente de por vida."</p><div class="rev-name">Propietario Local</div><div class="rev-area">Rancho Cucamonga, CA</div></div>
+      <div class="rev-card"><div class="rev-stars">★★★★★</div><p class="rev-text">"Mi AC se averió en un día de 105°. Tuve 3 profesionales llamándome en 20 minutos. Arreglado a las 4pm. Nos salvaron."</p><div class="rev-name">Propietario Local</div><div class="rev-area">Chino Hills, CA</div></div>
+      <div class="rev-card"><div class="rev-stars">★★★★★</div><p class="rev-text">"Obtuve 3 cotizaciones en una hora. Ahorré $800 comparado con la primera empresa que llamé. Así es como debe funcionar."</p><div class="rev-name">Propietario Local</div><div class="rev-area">Upland, CA</div></div>
+    </div>
+    <div style="text-align:center;margin-top:44px;"><button class="btn-primary" onclick="openModal()">Obtener Cotizaciones Gratis Ahora →</button></div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<section class="cta-band">
+  <div class="cta-title">¿Listo para Encontrar Su <em>Profesional de HVAC?</em></div>
+  <div class="cta-sub">60 segundos. Completamente gratis. Sin compromiso.</div>
+  <div class="cta-btns">
+    <button class="btn-white" onclick="openModal()">Obtener Cotizaciones Gratis →</button>
+    <a href="tel:9515054671" class="btn-outline-white">📞 Llamar (951) 505-4671</a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec" id="contacto" style="background:var(--white);">
+  <div class="seci" style="max-width:600px;">
+    <div class="slabel">Contáctenos</div>
+    <h2 class="sh2">Obtenga una <em>Cotización Gratis</em> Hoy</h2>
+    <p style="font-size:15px;color:var(--muted);margin:16px 0 28px;line-height:1.7;">Complete el formulario y un especialista local de HVAC le contactará en 30 minutos.</p>
+    <div id="booking-form">
+      <div class="frow"><input class="fi" id="bn" placeholder="Su Nombre *"/><input class="fi" id="bp" placeholder="Número de Teléfono *" type="tel"/></div>
+      <div class="frow"><input class="fi" id="bz" placeholder="Código Postal"/><select class="fsel" id="bs"><option value="">Servicio Necesario</option><option>Reparación de AC</option><option>Nueva Unidad de AC</option><option>Calefacción / Horno</option><option>Emergencia</option><option>Mantenimiento</option></select></div>
+      <input class="fi" id="be" placeholder="Correo Electrónico (opcional)" type="email"/>
+      <button class="sbtn" id="booking-btn" onclick="submitBooking()">Enviar Solicitud →</button>
+      <p class="fnote">🔒 Su información solo se comparte con profesionales locales seleccionados.</p>
+    </div>
+    <div id="booking-success" style="display:none;text-align:center;padding:32px 0;">
+      <div style="font-size:48px;margin-bottom:14px;">✅</div>
+      <div style="font-family:'Playfair Display',serif;font-size:22px;font-weight:800;color:var(--dark);margin-bottom:8px;">¡Solicitud Recibida!</div>
+      <div style="font-size:13px;color:var(--muted);">Le llamaremos en 30 minutos.<br/>Para emergencias: <a href="tel:9515054671" style="color:var(--rust);font-weight:700;">(951) 505-4671</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- INFO -->
+<div class="info-bar">
+  <div class="info-grid">
+    <div><div class="iicon">📍</div><div class="ititle">Área de Servicio</div><div class="ibody">Rancho Cucamonga, Chino Hills,<br/>Upland, Ontario y todo el IE</div></div>
+    <div><div class="iicon">🕐</div><div class="ititle">Horario</div><div class="ibody">Lun–Sáb: 7am–7pm<br/><strong>Emergencias 24/7</strong></div></div>
+    <div><div class="iicon">📞</div><div class="ititle">Llámenos</div><div class="ibody"><a href="tel:9515054671"><strong>(951) 505-4671</strong></a><br/>Cotizaciones gratis, sin compromiso</div></div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="fbrand">IE Home Comfort</div>
+        <div class="ftagline">Mercado de HVAC · Inland Empire</div>
+        <p class="fdesc">Conectando propietarios en Rancho Cucamonga, Chino Hills y el IE con profesionales locales de HVAC.</p>
+        <a href="tel:9515054671" class="fphone">(951) 505-4671</a>
+      </div>
+      <div>
+        <div class="fctitle">Servicios</div>
+        <ul class="flinks"><li><a onclick="openModal()">Reparación de AC</a></li><li><a onclick="openModal()">Nuevas Unidades de AC</a></li><li><a onclick="openModal()">Calefacción y Horno</a></li><li><a onclick="openModal()">Reparación de Emergencia</a></li><li><a onclick="openModal()">Mantenimiento</a></li></ul>
+      </div>
+      <div>
+        <div class="fctitle">Áreas de Servicio</div>
+        <ul class="flinks"><li><a onclick="openModal()">Rancho Cucamonga</a></li><li><a onclick="openModal()">Chino Hills</a></li><li><a onclick="openModal()">Upland</a></li><li><a onclick="openModal()">Ontario</a></li><li><a onclick="openModal()">Claremont</a></li><li><a onclick="openModal()">Fontana</a></li></ul>
+      </div>
+      <div>
+        <div class="fctitle">Empresa</div>
+        <ul class="flinks"><li><a href="#reviews">Opiniones</a></li><li><a onclick="openModal()">Cotización Gratis</a></li><li><a href="tel:9515054671">Ayuda de Emergencia</a></li></ul>
+      </div>
+    </div>
+    <div class="fbot">
+      <div class="fcopy">© 2025 IE Home Comfort. Todos los Derechos Reservados. Sirviendo Rancho Cucamonga, CA y el Inland Empire.</div>
+      <div class="faward">Sirviendo Rancho Cucamonga y el Inland Empire</div>
+    </div>
+  </div>
+</footer>
+
+<a href="tel:9515054671" class="smob">📞 Llamar Ahora — (951) 505-4671</a>
+
+<script>
+const ZAPIER = "https://hooks.zapier.com/hooks/catch/27593826/4yj9qiu/";
+let formData = {service:'', zip:'', phone:'', name:'', email:''};
+let currentStep = 1;
+
+function openModal() {
+  document.getElementById('modal').classList.add('open');
+  setTimeout(() => document.getElementById('mn').focus(), 100);
+}
+
+function closeModal() {
+  document.getElementById('modal').classList.remove('open');
+  setTimeout(() => {
+    document.getElementById('modal-body').style.display = 'block';
+    document.getElementById('modal-success').style.display = 'none';
+    document.getElementById('msub').disabled = false;
+    document.getElementById('msub').textContent = 'Obtener Mis Cotizaciones Gratis →';
+    ['mn','mp','mz'].forEach(id => document.getElementById(id).value = '');
+  }, 300);
+}
+
+document.getElementById('modal').addEventListener('click', e => { if (e.target === document.getElementById('modal')) closeModal(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+async function submitModal() {
+  const n = document.getElementById('mn').value.trim();
+  const p = document.getElementById('mp').value.trim();
+  if (!n || !p) { alert('Por favor ingrese su nombre y número de teléfono.'); return; }
+  const btn = document.getElementById('msub');
+  btn.disabled = true; btn.textContent = 'Conectando Ahora...';
+  await zap({name:n, phone:p, zip:document.getElementById('mz').value, service:document.getElementById('ms').value, form:'modal-es', lang:'Spanish'});
+  document.getElementById('modal-body').style.display = 'none';
+  document.getElementById('modal-success').style.display = 'block';
+}
+
+function selectService(service, el) {
+  document.querySelectorAll('.service-opt').forEach(o => o.classList.remove('selected'));
+  el.classList.add('selected');
+  formData.service = service;
+  setTimeout(() => goStep(2), 300);
+}
+
+function goStep(n) {
+  document.getElementById('step' + currentStep).classList.remove('active');
+  currentStep = n;
+  document.getElementById('step' + n).classList.add('active');
+  document.getElementById('progress').style.width = ((n/4)*100) + '%';
+  document.getElementById('form-steps').scrollIntoView({behavior:'smooth', block:'start'});
+}
+
+function goBack(n) { goStep(n); }
+
+function goStep3() {
+  const zip = document.getElementById('s2-zip').value.trim();
+  if (!zip || zip.length < 5) { alert('Por favor ingrese un código postal válido.'); return; }
+  formData.zip = zip;
+  goStep(3);
+}
+
+function goStep4() {
+  const phone = document.getElementById('s3-phone').value.trim();
+  if (!phone) { alert('Por favor ingrese su número de teléfono.'); return; }
+  formData.phone = phone;
+  goStep(4);
+}
+
+async function submitForm() {
+  const name = document.getElementById('s4-name').value.trim();
+  if (!name) { alert('Por favor ingrese su nombre.'); return; }
+  formData.name = name;
+  formData.email = document.getElementById('s4-email').value;
+  const btn = document.getElementById('final-btn');
+  btn.disabled = true; btn.textContent = 'Conectando Ahora...';
+  await zap({...formData, form:'step-form-es', lang:'Spanish'});
+  document.getElementById('form-steps').style.display = 'none';
+  document.getElementById('form-success').style.display = 'block';
+}
+
+async function submitBooking() {
+  const n = document.getElementById('bn').value.trim();
+  const p = document.getElementById('bp').value.trim();
+  if (!n || !p) { alert('Por favor ingrese su nombre y número de teléfono.'); return; }
+  const btn = document.getElementById('booking-btn');
+  btn.disabled = true; btn.textContent = 'Enviando...';
+  await zap({name:n, phone:p, zip:document.getElementById('bz').value, service:document.getElementById('bs').value, email:document.getElementById('be').value, form:'booking-es', lang:'Spanish'});
+  document.getElementById('booking-form').style.display = 'none';
+  document.getElementById('booking-success').style.display = 'block';
+}
+
+async function zap(data) {
+  try {
+    await fetch(ZAPIER, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: {'Content-Type': 'text/plain'},
+      body: JSON.stringify({...data, timestamp: new Date().toISOString(), source: 'IE Home Comfort ES'})
+    });
+  } catch(e) { console.log(e); }
+}
+
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const t = document.querySelector(a.getAttribute('href'));
+    if (t) { e.preventDefault(); t.scrollIntoView({behavior:'smooth'}); }
+  });
+});
+</script>
+</body>
+</html>
